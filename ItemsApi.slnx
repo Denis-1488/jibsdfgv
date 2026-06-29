@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Models/">
+    <File Path="Item.cs" />
+  </Folder>
+  <Project Path="ItemsApi.csproj" />
+</Solution>
